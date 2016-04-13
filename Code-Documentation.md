@@ -10,4 +10,4 @@ _Please bear in mind that little or no documentation will be made over classes o
 
 [Website](https://github.com/Hermanoid/RoboBears/wiki/Website)
 
-[Robot](https://github.com/Hermanoid/RoboBears/wiki/Robot)
+[Robot](https://github.com/Hermanoid/RoboBears/wiki/Robot)  (primarily modified java)
