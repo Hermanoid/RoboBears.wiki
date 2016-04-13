@@ -1,5 +1,7 @@
 Welcome to the RoboBears wiki!
 
-Subdivisions:
+### Subdivisions:
+
 History
+
 Code Documentation (beta?)
