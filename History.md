@@ -10,6 +10,6 @@ Information here will be structured by season, then category, then any other sub
 
 [2015-16](https://github.com/Hermanoid/RoboBears/wiki/2015-16)
 
-[2016-17](https://github.com/Hermanoid/RoboBears/wiki/2016-16)
+[2016-17](https://github.com/Hermanoid/RoboBears/wiki/2016-17)
 
 ***
